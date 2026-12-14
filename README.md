@@ -7,4 +7,4 @@ Run from this folder with `python fetch_data.py` (or `python3 fetch_data.py` on 
 
 The project now stores users and fetched records in SQLite. Run `python load_data.py` from this folder to create and fill `DATA/app.db`. The database and `DATA/users.txt` are local files and are excluded by `.gitignore`.
 
-The completed Week 10 walkthroughs, lab, examples, and instructor demo are in `Week 10 - SQL, Properly/`.
+The completed Week 10 walkthroughs and lab are in `Week 10 - SQL, Properly/`.

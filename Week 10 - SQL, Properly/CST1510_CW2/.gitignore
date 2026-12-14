@@ -1,6 +1,0 @@
-# Local database contains user password hashes and stays on this computer.
-DATA/app.db
-
-# Python files generated while running the notebooks
-__pycache__/
-*.py[cod]
